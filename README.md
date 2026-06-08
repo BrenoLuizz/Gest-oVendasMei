@@ -1,50 +1,174 @@
-# Welcome to your Expo app 👋
+# Gestão MEI — Sistema Completo para Microempreendedores
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Sistema full stack desenvolvido para gerenciamento completo de MEI (Microempreendedor Individual), com backend em Node.js + SQLite e frontend mobile em React Native/Expo.
 
-## Get started
+O aplicativo permite controlar vendas, estoque, clientes, produtos, financeiro e emissão/importação de NF-e através de QR Code em tempo real.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+# Funcionalidades
 
-2. Start the app
+## Autenticação
+- Login com JWT
+- Cadastro de usuários
+- Multiusuário
+- Níveis de acesso:
+  - Administrador
+  - Funcionário
+- Proteção de rotas
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## Dashboard Inteligente
+- Total de vendas
+- Quantidade de pedidos
+- Total de clientes
+- Total de produtos
+- Controle do limite MEI
+- Alertas automáticos de faturamento
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Gestão de Clientes
+- Cadastro de clientes
+- Edição de clientes
+- Exclusão de clientes
+- Nome
+- Telefone
+- E-mail
+- CPF
+- Endereço
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## Gestão de Produtos
+- Cadastro de produtos
+- Código de barras
+- Categorias
+- Controle de estoque
+- Estoque mínimo
+- Atualização automática de quantidade
+
+---
+
+## Controle de Estoque
+- Entrada de estoque
+- Saída de estoque
+- Histórico de movimentações
+- Alertas de estoque baixo
+- Baixa automática ao realizar vendas
+
+---
+
+## Vendas
+- Cadastro de vendas
+- Controle de quantidade
+- Métodos de pagamento
+- Atualização automática do estoque
+
+---
+
+## Scanner QR Code NF-e
+- Leitura de QR Code pela câmera
+- Importação automática de NF-e
+- Interpretação XML
+- Cadastro automático de produtos
+- Salvamento de notas fiscais
+
+---
+
+## Financeiro
+- Controle de receitas
+- Controle de despesas
+- Categorias financeiras
+
+---
+
+## Relatórios
+- Geração de PDF
+- Relatório completo de vendas
+
+---
+
+# Tecnologias Utilizadas
+
+## Backend
+- Node.js
+- Express
+- SQLite
+- JWT
+- Bcrypt
+- PDFKit
+- Axios
+- XML2JS
+
+## Frontend
+- React Native
+- Expo
+- React Navigation
+- Expo Camera
+- Axios
+
+---
+
+# Estrutura do Projeto
 
 ```bash
-npm run reset-project
+gestao_mei/
+│
+├── backend/
+│   ├── server.js
+│   ├── database.sqlite
+│
+├── frontend/
+│   ├── App.js
+│   ├── src/
+│       ├── screens/
+│       ├── services/
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+# Como Rodar o Projeto
 
-To learn more about developing your project with Expo, look at the following resources:
+## Backend
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+cd backend
+npm install
+node server.js
+```
 
-## Join the community
+Servidor:
 
-Join our community of developers creating universal apps.
+```txt
+http://localhost:3000
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## Frontend
+
+```bash
+cd frontend
+npm install
+npx expo start
+```
+
+---
+
+# Usuário Administrador
+
+```txt
+E-mail: admin@admin.com
+Senha: 123456
+```
+
+---
+
+# Objetivo do Projeto
+
+Criar uma plataforma moderna e completa para pequenos negócios e MEIs controlarem suas operações diretamente pelo celular, com praticidade, automação e controle financeiro integrado.  git add .
+git commit -m "README corrigido"
+git push
+
